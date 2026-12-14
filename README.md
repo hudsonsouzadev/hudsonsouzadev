@@ -1,16 +1,48 @@
-## Hi there 👋
+# Hi there, I'm Hudson Souza 👋
 
-<!--
-**hudsonsouzadev/hudsonsouzadev** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<h1 align="center">Hi there, I'm Hudson Souza 👋</h1>
 
-Here are some ideas to get you started:
+<p align="center">
+  <img src="./assets/indie-web.png" alt="Indie Web Developer" width="250" height="250" />
+</p>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+<h3 align="center">Technologies & Tools</h3>
+
+<table align="center">
+  <tr>
+    <td align="center" width="120">
+      <img src="https://skillicons.dev/icons?i=dotnet" alt=".NET" width="50" height="50" />
+      <br>.NET
+    </td>
+    <td align="center" width="120">
+      <img src="https://skillicons.dev/icons?i=cs" alt="C#" width="50" height="50" />
+      <br>C#
+    </td>
+    <td align="center" width="120">
+      <img src="https://skillicons.dev/icons?i=mssql" alt="SQL Server" width="50" height="50" />
+      <br>SQL Server
+    </td>
+    <td align="center" width="120">
+      <img src="https://skillicons.dev/icons?i=dotnet" alt="ADO.NET" width="50" height="50" />
+      <br>ADO.NET
+    </td>
+  </tr>
+  <tr>
+    <td align="center" width="120">
+      <img src="https://skillicons.dev/icons?i=js" alt="JavaScript" width="50" height="50" />
+      <br>JavaScript
+    </td>
+    <td align="center" width="120">
+      <img src="https://skillicons.dev/icons?i=html" alt="HTML5" width="50" height="50" />
+      <br>HTML5
+    </td>
+    <td align="center" width="120">
+      <img src="https://skillicons.dev/icons?i=css" alt="CSS3" width="50" height="50" />
+      <br>CSS3
+    </td>
+    <td align="center" width="120">
+      <img src="https://skillicons.dev/icons?i=dotnet" alt="ASP.NET Core" width="50" height="50" />
+      <br>ASP.NET Core
+    </td>
+  </tr>
+</table>
