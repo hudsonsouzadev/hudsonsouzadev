@@ -102,7 +102,7 @@
 <table align="center">
   <tr>
     <td align="center" width="120">
-      <img src="https://skillicons.dev/icons?i=apache" alt="Apache HTTP" width="50" height="50" />
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/apache/apache-original.svg" alt="Apache HTTP" width="50" height="50" />
       <br>Apache HTTP
     </td>
     <td align="center" width="120">
@@ -113,12 +113,12 @@
       <img src="https://skillicons.dev/icons?i=postgres" alt="PostgreSQL" width="50" height="50" />
       <br>PostgreSQL
     </td>
-  </tr>
-  <tr>
     <td align="center" width="120">
       <img src="https://skillicons.dev/icons?i=prisma" alt="Prisma" width="50" height="50" />
       <br>Prisma
     </td>
+  </tr>
+  <tr>
     <td align="center" width="120">
       <img src="https://skillicons.dev/icons?i=ts" alt="TypeScript" width="50" height="50" />
       <br>TypeScript
@@ -131,12 +131,12 @@
       <img src="https://skillicons.dev/icons?i=html" alt="HTML5" width="50" height="50" />
       <br>HTML5
     </td>
-  </tr>
-  <tr>
     <td align="center" width="120">
       <img src="https://skillicons.dev/icons?i=css" alt="CSS3" width="50" height="50" />
       <br>CSS3
     </td>
+  </tr>
+  <tr>
     <td align="center" width="120">
       <img src="https://skillicons.dev/icons?i=spring" alt="Spring Boot" width="50" height="50" />
       <br>Spring Boot
