@@ -91,3 +91,50 @@
     </td>
   </tr>
 </table>
+
+<h3 align="center">Java & Spring Boot Stack</h3>
+
+<table align="center">
+  <tr>
+    <td align="center" width="120">
+      <img src="https://skillicons.dev/icons?i=java" alt="JVM" width="50" height="50" />
+      <br>JVM
+    </td>
+    <td align="center" width="120">
+      <img src="https://skillicons.dev/icons?i=java" alt="Java" width="50" height="50" />
+      <br>Java
+    </td>
+    <td align="center" width="120">
+      <img src="https://skillicons.dev/icons?i=spring" alt="Spring Boot" width="50" height="50" />
+      <br>Spring Boot
+    </td>
+  </tr>
+  <tr>
+    <td align="center" width="120">
+      <img src="https://skillicons.dev/icons?i=postgres" alt="PostgreSQL" width="50" height="50" />
+      <br>PostgreSQL
+    </td>
+    <td align="center" width="120">
+      <img src="https://skillicons.dev/icons?i=prisma" alt="Prisma" width="50" height="50" />
+      <br>Prisma
+    </td>
+    <td align="center" width="120">
+      <img src="https://skillicons.dev/icons?i=ts" alt="TypeScript" width="50" height="50" />
+      <br>TypeScript
+    </td>
+  </tr>
+  <tr>
+    <td align="center" width="120">
+      <img src="https://skillicons.dev/icons?i=angular" alt="Angular" width="50" height="50" />
+      <br>Angular
+    </td>
+    <td align="center" width="120">
+      <img src="https://skillicons.dev/icons?i=html" alt="HTML5" width="50" height="50" />
+      <br>HTML5
+    </td>
+    <td align="center" width="120">
+      <img src="https://skillicons.dev/icons?i=css" alt="CSS3" width="50" height="50" />
+      <br>CSS3
+    </td>
+  </tr>
+</table>
