@@ -48,7 +48,7 @@
   </tr>
 </table>
 
-<h3 align="center">Secondary stack</h3>
+<!-- h3 align="center">Secondary stack</h3>
 
 <table align="center">
   <tr>
@@ -96,9 +96,9 @@
     <td align="center" width="120"></td>
     <td align="center" width="120"></td>
   </tr>
-</table>
+</table> -->
 
-<h3 align="center">Java & Spring Boot Stack</h3>
+<h3 align="center">Secondary stack</h3>
 
 <table align="center">
   <tr>
