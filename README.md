@@ -19,8 +19,8 @@
       <br>C#
     </td>
     <td align="center" width="120">
-      <img src="https://skillicons.dev/icons?i=mssql" alt="SQL Server" width="50" height="50" />
-      <br>SQL Server
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/microsoftsqlserver/microsoftsqlserver-plain.svg"
+     alt="SQL Server" width="50" height="50" />
     </td>
     <td align="center" width="120">
       <img src="https://skillicons.dev/icons?i=dotnet" alt="ADO.NET" width="50" height="50" />
