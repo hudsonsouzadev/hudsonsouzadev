@@ -46,3 +46,48 @@
     </td>
   </tr>
 </table>
+
+<h3 align="center">Secondary stack</h3>
+
+<table align="center">
+  <tr>
+    <td align="center" width="120">
+      <img src="https://skillicons.dev/icons?i=dotnet" alt=".NET" width="50" height="50" />
+      <br>.NET
+    </td>
+    <td align="center" width="120">
+      <img src="https://skillicons.dev/icons?i=cs" alt="C#" width="50" height="50" />
+      <br>C#
+    </td>
+    <td align="center" width="120">
+      <img src="https://skillicons.dev/icons?i=postgres" alt="PostgreSQL" width="50" height="50" />
+      <br>PostgreSQL
+    </td>
+    <td align="center" width="120">
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/entityframeworkcore/entityframeworkcore-original.svg" alt="EF Core" width="50" height="50" />
+      <br>EF Core
+    </td>
+  </tr>
+  <tr>
+    <td align="center" width="120">
+      <img src="https://skillicons.dev/icons?i=ts" alt="TypeScript" width="50" height="50" />
+      <br>TypeScript
+    </td>
+    <td align="center" width="120">
+      <img src="https://skillicons.dev/icons?i=angular" alt="Angular" width="50" height="50" />
+      <br>Angular
+    </td>
+    <td align="center" width="120">
+      <img src="https://skillicons.dev/icons?i=css" alt="CSS3" width="50" height="50" />
+      <br>CSS3
+    </td>
+    <td align="center" width="120">
+      <img src="https://skillicons.dev/icons?i=html" alt="HTML5" width="50" height="50" />
+      <br>HTML5
+    </td>
+    <td align="center" width="120">
+      <img src="https://skillicons.dev/icons?i=dotnet" alt="ASP.NET Core" width="50" height="50" />
+      <br>ASP.NET Core
+    </td>
+  </tr>
+</table>
