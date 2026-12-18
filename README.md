@@ -85,10 +85,15 @@
       <img src="https://skillicons.dev/icons?i=html" alt="HTML5" width="50" height="50" />
       <br>HTML5
     </td>
+  </tr>
+  <tr>
     <td align="center" width="120">
       <img src="https://skillicons.dev/icons?i=dotnet" alt="ASP.NET Core" width="50" height="50" />
       <br>ASP.NET Core
     </td>
+    <td align="center" width="120"></td>
+    <td align="center" width="120"></td>
+    <td align="center" width="120"></td>
   </tr>
 </table>
 
@@ -108,12 +113,12 @@
       <img src="https://skillicons.dev/icons?i=spring" alt="Spring Boot" width="50" height="50" />
       <br>Spring Boot
     </td>
-  </tr>
-  <tr>
     <td align="center" width="120">
       <img src="https://skillicons.dev/icons?i=postgres" alt="PostgreSQL" width="50" height="50" />
       <br>PostgreSQL
     </td>
+  </tr>
+  <tr>
     <td align="center" width="120">
       <img src="https://skillicons.dev/icons?i=prisma" alt="Prisma" width="50" height="50" />
       <br>Prisma
@@ -122,8 +127,6 @@
       <img src="https://skillicons.dev/icons?i=ts" alt="TypeScript" width="50" height="50" />
       <br>TypeScript
     </td>
-  </tr>
-  <tr>
     <td align="center" width="120">
       <img src="https://skillicons.dev/icons?i=angular" alt="Angular" width="50" height="50" />
       <br>Angular
@@ -132,9 +135,14 @@
       <img src="https://skillicons.dev/icons?i=html" alt="HTML5" width="50" height="50" />
       <br>HTML5
     </td>
+  </tr>
+  <tr>
     <td align="center" width="120">
       <img src="https://skillicons.dev/icons?i=css" alt="CSS3" width="50" height="50" />
       <br>CSS3
     </td>
+    <td align="center" width="120"></td>
+    <td align="center" width="120"></td>
+    <td align="center" width="120"></td>
   </tr>
 </table>
