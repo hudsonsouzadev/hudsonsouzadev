@@ -1,4 +1,4 @@
-# Hi there, I'm Hudson Souza 👋
+<!-- # Hi there, I'm Hudson Souza 👋-->
 
 <h1 align="center">Hi there, I'm Hudson Souza 👋</h1>
 
