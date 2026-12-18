@@ -6,7 +6,7 @@
   <img src="./assets/indie-web.png" alt="Indie Web Developer" width="250" height="250" />
 </p>
 
-<h3 align="center">Technologies & Tools</h3>
+<h3 align="center">Main stack</h3>
 
 <table align="center">
   <tr>
