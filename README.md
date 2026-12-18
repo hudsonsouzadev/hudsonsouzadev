@@ -102,16 +102,12 @@
 <table align="center">
   <tr>
     <td align="center" width="120">
-      <img src="https://skillicons.dev/icons?i=java" alt="JVM" width="50" height="50" />
-      <br>JVM
+      <img src="https://skillicons.dev/icons?i=apache" alt="Apache HTTP" width="50" height="50" />
+      <br>Apache HTTP
     </td>
     <td align="center" width="120">
       <img src="https://skillicons.dev/icons?i=java" alt="Java" width="50" height="50" />
       <br>Java
-    </td>
-    <td align="center" width="120">
-      <img src="https://skillicons.dev/icons?i=spring" alt="Spring Boot" width="50" height="50" />
-      <br>Spring Boot
     </td>
     <td align="center" width="120">
       <img src="https://skillicons.dev/icons?i=postgres" alt="PostgreSQL" width="50" height="50" />
@@ -140,6 +136,10 @@
     <td align="center" width="120">
       <img src="https://skillicons.dev/icons?i=css" alt="CSS3" width="50" height="50" />
       <br>CSS3
+    </td>
+    <td align="center" width="120">
+      <img src="https://skillicons.dev/icons?i=spring" alt="Spring Boot" width="50" height="50" />
+      <br>Spring Boot
     </td>
     <td align="center" width="120"></td>
     <td align="center" width="120"></td>
