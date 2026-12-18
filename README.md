@@ -78,12 +78,12 @@
       <br>Angular
     </td>
     <td align="center" width="120">
-      <img src="https://skillicons.dev/icons?i=css" alt="CSS3" width="50" height="50" />
-      <br>CSS3
-    </td>
-    <td align="center" width="120">
       <img src="https://skillicons.dev/icons?i=html" alt="HTML5" width="50" height="50" />
       <br>HTML5
+    </td>
+    <td align="center" width="120">
+      <img src="https://skillicons.dev/icons?i=css" alt="CSS3" width="50" height="50" />
+      <br>CSS3
     </td>
   </tr>
   <tr>
