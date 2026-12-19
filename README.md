@@ -3,7 +3,7 @@
 <h1 align="center">Hi there, I'm Hudson Souza 👋</h1>
 
 <p align="center">
-  <img src="./assets/indie-web-developer.png" alt="Indie Web Developer" width="200" height="250" />
+  <img src="./assets/indie-web-developer.png" alt="Indie Web Developer" width="200" height="200" />
 </p>
 
 <h3 align="center">Main stack</h3>
